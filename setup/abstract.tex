@@ -1,0 +1,47 @@
+% !Mode:: "TeX:UTF-8" 
+
+%-----------------------------------------------------------------------------------------
+% 中文摘要
+\clearpage
+\titlespacing{\chapter}{0pt}{0mm}{5mm}
+\Abstract{摘\quad 要}{Abstract (In Chinese)}
+
+
+\defaultfont
+
+本文基于Overleaf上开源的XJTU Bachelor Thesis~\LaTeX~Template \footnote{https://www.overleaf.com/latex/templates/xjtu-bachelor-thesis-latex-template/vtrzctjqnpzv}，在此基础上基于个人理解进行了少许修改。修改内容如下：
+
+\begin{itemize}
+    \item 修改了页眉双实线的绘制逻辑，与baseline解耦，并更加接近学校word模板中的样式；
+    \item 修改了段间间距，将其设置为0，与学校word模板中的设置一致；
+    \item 修复了原本设置的字间距不能生效的问题；
+    \item 适配了更新的API，可以在TeX Live 2025环境下无警告编译通过；
+    \item 增加了默认的支持中文的等宽字体设置，方便代码插入时的中文显示（{\color{red} 注意：学校模板并没有关于等宽字体使用的相关规定}）；
+    \item 解决了一些其他在使用过程中遇到的问题。
+\end{itemize}
+
+本着造福校友的原则，将本项目开源\footnote{https://github.com/xuyisen-x/XJTU-Bachelor-Thesis-LaTeX-Template}。{\color{red}本文的编译环境为XeLaTeX，TeX Live Version为\texttt{2025}}。如有同学发现了本模板的不足之处，欢迎前往GitHub提交Issue或PR。
+
+摘要是论文的高度概括，是全文的缩影，是长篇论文不可缺少的组成部分。要求用中、英文分别书写，一篇摘要不少于 400 字。英文摘要与中文摘要的内容和格式必须一致。
+
+\vspace{\baselineskip}
+\noindent{\textbf{ 关\hspace{0.5em}键\hspace{0.5em}词：}} 西安交通大学学士学位论文；毕业设计；\LaTeX
+
+
+%-----------------------------------------------------------------------------------------
+% 英文摘要
+\clearpage
+%\phantomsection
+\markboth{Abstract}{Abstract}
+
+\titlespacing{\chapter}{0pt}{0mm}{5mm}
+\chapter*{ABSTRACT}
+
+\noindent You will never want to use Word again after you know how to write in \LaTeX.
+
+\vspace{\baselineskip}
+\noindent{\textbf{KEY WORDS:}} XJTU B.S. thesis; \LaTeX
+
+
+\titlespacing{\chapter}{0pt}{-6mm}{5mm}
+\clearpage{\pagestyle{empty}\cleardoublepage}

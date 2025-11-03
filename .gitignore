@@ -1,0 +1,86 @@
+# ===============================
+# LaTeX temporary / auxiliary files
+# ===============================
+*.aux
+*.bbl
+*.blg
+*.brf
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.lol
+*.out
+*.toc
+*.synctex.gz
+*.synctex(busy)
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+*.log
+*.xdv
+*.run.xml
+*.bcf
+*.dvi
+*.pdfsync
+*.upa
+*.upb
+*.thm
+
+# glossaries / nomenclatures
+*.glo
+*.gls
+*.glg
+*.ist
+*.acn
+*.acr
+*.alg
+
+# latexmk / arara / other build tools
+*.blx.bib
+*.makefile
+*.latexmkrc
+*.auxlock
+
+# minted / listings / code highlighting
+_minted*
+*.pyg
+*.listing
+
+# TikZ / pgfplots externalization
+*.dpth
+*.md5
+*.auxlock
+*.dep
+*.figlist
+*.loglist
+*.tmp
+
+# Preview / temporary outputs
+*.tmp
+*.bak
+*.sav
+*.old
+*.backup
+
+# Editors (VS Code, TeXstudio, etc.)
+.vscode/
+*.synctex.gz(busy)
+*.texpadtmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# ===============================
+# Build directories
+# ===============================
+_build/
+output/
+out/
+cache/
+latex.out/
+tmp/
